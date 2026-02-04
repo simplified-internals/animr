@@ -1,0 +1,19 @@
+[package]
+name = "animr-examples"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+resolver = "2"
+members = ["crates/animr","crates/core", "crates/derive_lerp"]
+
+[dependencies]
+animr = { path = "crates/animr" }
+
+[[example]]
+name = "01_vectors"
+path = "examples/01_vectors.rs"
+
+[[example]]
+name = "01_colors"
+path = "examples/01_colors.rs"

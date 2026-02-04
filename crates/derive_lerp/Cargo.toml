@@ -1,0 +1,12 @@
+[package]
+name = "animr_derive_lerp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+syn = "2.0.32"
+quote = "1.0.32"
+proc-macro2 = "1.0.106"
+
+[lib]
+proc-macro = true
