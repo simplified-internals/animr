@@ -9,11 +9,16 @@ members = ["crates/animr","crates/core", "crates/derive_lerp"]
 
 [dependencies]
 animr = { path = "crates/animr" }
+macroquad = "0.4.14"
 
 [[example]]
 name = "01_vectors"
 path = "examples/01_vectors.rs"
 
 [[example]]
-name = "01_colors"
-path = "examples/01_colors.rs"
+name = "02_colors"
+path = "examples/02_colors.rs"
+
+[[example]]
+name = "03_element"
+path = "examples/03_element.rs"

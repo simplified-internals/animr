@@ -322,7 +322,10 @@ pub fn ease_in_out_bounce(x: f32) -> f32 {
         (1.0 + ease_out_bounce(2.0 * x - 1.0)) / 2.0
     }
 }
+
+#[derive(Default, Debug, Clone)]
 pub enum Ease {
+    #[default]
     EaseInSine,
     EaseOutSine,
     EaseInOutSine,
