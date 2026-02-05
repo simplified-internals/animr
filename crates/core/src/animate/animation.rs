@@ -117,7 +117,7 @@ where
         let total_iterations = elapsed / duration;
         let mut playhead = Self::playhead_from_total_iterations(total_iterations);
 
-        // Apply repeat.
+        // Apply repeat (iteration count).
         let adjust = self.repeat_adjust(total_iterations, &mut playhead);
         if adjust.finished {
             self.finished = true;

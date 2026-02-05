@@ -1,4 +1,7 @@
-use animr::{AnimateParameters, Animation, AnimationDirection, AnimationRepeat, Ease, Lerp};
+use animr::{
+    Lerp,
+    animate::{AnimateParameters, Animation, AnimationRepeat},
+};
 use macroquad::{
     color::{BLACK, Color as MColor},
     shapes::draw_rectangle,

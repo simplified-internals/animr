@@ -1,4 +1,4 @@
-use crate::Ease;
+use crate::ease::Ease;
 
 use super::{AnimationDirection, AnimationRepeat};
 
